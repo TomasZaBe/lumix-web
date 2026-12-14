@@ -1,6 +1,6 @@
 # Lumix · Portal Web Institucional (React + Vite)
 
-Portal del Colegio Fénix para el equipo del colegio. Es un proyecto **independiente** de la app móvil (`../lumix-mobile`): tiene sus propias dependencias, su propia configuración y se publica por separado. Lo único que comparten es la **base de datos en Supabase**.
+Portal del Colegio Fénix para el equipo del colegio. Es un proyecto **independiente** de la app móvil ([lumix-mobile](https://github.com/TomasZaBe/lumix-mobile)): tiene sus propias dependencias, su propia configuración y se publica por separado. Lo único que comparten es la **base de datos en Supabase**.
 
 | Rol | Qué ve |
 |---|---|
@@ -13,7 +13,7 @@ Cada cuenta ve solo la sección de su rol. El rol se lee de la tabla `perfiles` 
 ## Requisitos
 
 - Node.js 20 o superior
-- Las migraciones de `../supabase/migrations` aplicadas en el proyecto de Supabase (en orden)
+- Las migraciones de la base de datos aplicadas en Supabase, en orden. Están en el repositorio general [lumix-demo](https://github.com/TomasZaBe/lumix-demo), carpeta `supabase/migrations`
 
 ## Ejecutar en local
 
@@ -60,3 +60,12 @@ src/
     ├── comunicados.ts          # publicación de comunicados
     └── tipos.ts
 ```
+
+
+## Repositorios del proyecto Lumix
+
+| Repositorio | Contenido |
+|---|---|
+| [lumix-mobile](https://github.com/TomasZaBe/lumix-mobile) | App para estudiantes y apoderados (Expo / React Native) |
+| [lumix-web](https://github.com/TomasZaBe/lumix-web) | Portal para Docente, Dupla Psicosocial y Directivo (React + Vite) |
+| [lumix-demo](https://github.com/TomasZaBe/lumix-demo) | Proyecto general: base de datos (`supabase/migrations`), servidor del chat y demo de presentación |
